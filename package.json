@@ -1,0 +1,15 @@
+{
+  "name": "habit-flow",
+  "version": "1.0.0",
+  "description": "A production-ready Habit Tracker web application using HTML, CSS, Bootstrap, JavaScript, Fetch API, LocalStorage, and JSON Server.",
+  "private": true,
+  "scripts": {
+    "server": "json-server --watch db.json --port 3000",
+    "app": "npx serve . -l 5500",
+    "start": "npm run server"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4",
+    "serve": "^14.2.4"
+  }
+}
